@@ -1,9 +1,9 @@
 # Proyecto de Despliegue Automático en Azure
 
 **Información del Estudiante:**
-* Nombre: Marlon [Tus Apellidos]
-* Carnet/ID: [Tu número]
-* Curso: [Nombre del curso]
+* Nombre: Marlon Guillermo Ruano Marroquín
+* Carné: 0902-22-12203
+* Curso: Ingeniería de Software 
 
 **Descripción del proyecto:**
 Esta es una aplicación web sencilla desarrollada en Node.js con Express. 
